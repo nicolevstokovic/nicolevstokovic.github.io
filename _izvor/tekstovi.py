@@ -5,6 +5,100 @@
 
 TEKSTOVI = [
     {
+        "vrsta": "pjesma",
+        "datum": "2026-12-02",
+        "hr": {
+            "slug": "kisa",
+            "naslov": "Kiša",
+            "opis": "Kišno jutro u ritmu kapi: od kreveta do groma.",
+            "tekst": """
+Kap tap po kap tap tap
+ustani iz kreveta, vani je mrak.
+
+Tap kap po tap kap kap
+skuhaj kavu, spremi se, popij na iskap.
+
+Kap tap po kap tap tap
+vozi kroz maglu: ležeći, lišće, štap.
+
+Tap kap po tap kap kap
+kišobran, voda niz ovratnik, lokva, šljap.
+
+Kap tap po kap tap tap
+kasniš, stižeš, ne da ti se, otkucava sa-T.
+
+Tap kap po tap kap kap
+bez sunca, opet… i samo oblak.
+
+Kap tap po kap tap tap
+misli k’o lokve, sve puniji slap.
+
+Tap kap po tap kap kap
+GROM. . . . Kap. Pa klap. I opet mrak.
+""",
+        },
+        "en": {
+            "slug": "rain",
+            "naslov": "Rain",
+            "opis": "A rainy morning in the rhythm of drops: from bed to thunder.",
+            "tekst": """
+Drip drop a drip drop drop
+out of bed, outside the dark won’t stop.
+
+Plip plop a plip plop plop
+coffee, get dressed, drink it to the very last drop.
+
+Drip drop a drip drop drop
+drive through the fog: bump, leaves, a stick on top.
+
+Plip plop a plip plop plop
+the umbrella, rain down the collar, a puddle, a plop.
+
+Drip drop a drip drop drop
+you’re late, you’re in, you don’t feel like it, tick-TOCK.
+
+Plip plop a plip plop plop
+no sun, again… just grey, nonstop.
+
+Drip drop a drip drop drop
+thoughts like puddles, filling to the top.
+
+Plip plop a plip plop plop
+THUNDER. . . . Drop. Then pop. The dark that doesn’t stop.
+""",
+        },
+        "it": {
+            "slug": "la-pioggia",
+            "naslov": "La pioggia",
+            "opis": "Una mattina di pioggia al ritmo delle gocce: dal letto al tuono.",
+            "tekst": """
+Plic ploc e plic ploc ploc
+alzati dal letto, fuori è buio ancora.
+
+Ploc plic e ploc plic plic
+fai il caffè, preparati, bevilo d’un fiato ora.
+
+Plic ploc e plic ploc ploc
+guida nella nebbia: dosso, foglie, un ramo, crac.
+
+Ploc plic e ploc plic plic
+ombrello, acqua nel colletto, pozzanghera, ciac!
+
+Plic ploc e plic ploc ploc
+sei in ritardo, arrivi, ti manca la voglia, tic-TAC.
+
+Ploc plic e ploc plic plic
+niente sole, di nuovo… e solo nuvole non stop.
+
+Plic ploc e plic ploc ploc
+pensieri come pozzanghere, piene di più e più ancora.
+
+Ploc plic e ploc plic plic
+TUONO. . . . Plic. Poi clic. E di nuovo buio, ancora.
+""",
+        },
+    },
+    {
         "vrsta": "crtica",
         "datum": "2026-11-24",
         "hr": {
