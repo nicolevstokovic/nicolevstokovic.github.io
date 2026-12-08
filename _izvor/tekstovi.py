@@ -5,6 +5,106 @@
 
 TEKSTOVI = [
     {
+        "vrsta": "crtica",
+        "datum": "2026-12-09",
+        "hr": {
+            "slug": "to-je-doba-godine",
+            "naslov": "To je doba godine",
+            "opis": "Crtica o adventu s djecom: bura, red za Svetog Nikolu i šljokice do Uskrsa.",
+            "tekst": """
+Postoje dvije vrste ljudi na adventu u bilo kojem gradu ili općini. Oni koji dođu na kuhano vino (ili sve popularniji gin) i oni koji dođu s djecom.
+
+Ja sam ova druga. Iako njušim rubove prve i ponekad im se nakratko pridružim, ako sam sigurna da je dijete na vrtuljku i da se to divno piće sasvim sigurno neće ohladiti ili proliti. Romantične šetnje pragom tolerancije.
+
+Pripreme za advent počinju u mojoj glavi dan prije: u koliko ćemo sati ustati (iako smo svi u šest već budni ionako), tko će što jesti i kad, da budu siti kad stignemo, i što ću im obući da ne promrznu.
+
+Ujutro, kad su svi oprani, odjeveni i nahranjeni, kreće priprema za izlazak. Tople termo čarape. Tople tenisice, na koje ću dobiti dva protesta i možda jedan isplaženi jezik, jer nisu dobre za trčanje. Najdeblje jakne, u kojima stoje kao pingvini na ledu i bez pomoći nemaju manevra. Voda, voće, možda grickalice, maramice (vlažne i obične), rezervna odjeća.
+
+Program počinje kako je najavljeno. Istodobno počinje i jaka bura. Buru nikad ne najave unaprijed, barem ne kako treba, ali ona uvijek dođe. Došulja se i uvuče u kosti. Ti se smiješ i čeznutljivo gledaš u toplo piće. Bilo koje.
+
+Došli smo na program s radionicama. Moju djecu radionice, naravno, ne zanimaju. Zasad. Oni vide kočiju i vlakić, fritule, balone, šećernu vunu. Pravi *jackpot* za mirnu večer.
+
+U koji god red stanem, krivo sam odabrala. Najduži je ipak red za Svetog Nikolu ili Djeda Božićnjaka. Strpljenje izgubim odmah, iako sam trenirala u redovima za osobnu iskaznicu i upis predmeta u studentskoj referadi. Dok čekamo, moji tri puta promijene mišljenje o tome što žele za Božić. Maline, koje možeš kupiti samo ljeti. Naočale za ronjenje, ista stvar. Bazen, koji ne stane u dvorište. Šljokice, svoj auto i čarape na princezu ili pseću ophodnju. Priznajem, skromno. Kad dođemo na red, oboje šute. Ne, ispričavam se, nitko ne kaže svoju želju. Jedan se skameni, druga vrišti, ali od želje ni ž. Muž slika dok ja jednog držim pod miškom kao štrucu kruha, a drugu hvatam za kapuljaču da ne ode sama na kočiju. Prekrasno. Odradili smo i božićno slikanje. *One take.*
+
+Sljedeća je na redu radionica izrade božićnih ukrasa. Sa šljokicama, naravno. I škarama, i ljepilom, i koncem. Udahnem duboko. Šljokice će biti u mojoj i njihovoj kosi, u autu, u perilici rublja, a odande će prelaziti na drugu odjeću u pranju, sve do Uskrsa. Mala će biti sretna, moj muž baš i ne.
+
+Brzo dođe vrijeme za predstavu. Čitaj: fritule za sve. To znači i da ćemo svi sjesti. Klinci u prvom redu, nas dvoje za nekim visokim stolom. Napokon. Plješću, smiju se, ja slikam i pomislim: „Ah, to divno doba godine!“ I baš kad vilenjak otkriva poklon ispod bora i čeka da djeca jednoglasno uzviknu „Evo ga!“, ja čujem: „Mama, meni se kaka!“ Nekakav poklon je zasigurno stigao.
+
+Brže-bolje tražimo mjesto, a najizazovnije od svega je skinuti slojeve odjeće i pridržati dijete. Pazi da ne umočiš šal, da ne padne rukavica. Pala je. Pa drugom rukom traži vlažne maramice, koje su, naravno, na dnu torbe. Tko ih je tamo stavio?! Brišem, držim, hvatam, i nakon tri i pol minute koje se čine kao tri sata, evo nas vani.
+
+Fritule su i dalje vruće kad se vratimo. Mali puhne u njih s takvom predanošću da mi šećer u prahu završi u očima. Dvije padnu na pod. Ostatak predstave provodim objašnjavajući zašto se ne jede s poda, bez obzira na to koliko je fino.
+
+Doma se vraćamo kočijom. Red se do kraja programa raspao, a i blizu nam je. Kuhano vino ostaje za visokim stolovima, daleko od pozornice i kreativnih radionica. I dalje miriši, ali ja moram pamtiti gdje je druga rukavica.
+
+I onda shvatim da nisam vidjela lampice i ukrase na placi. Gledala sam djecu kako gledaju lampice i ukrase. I to je, valjda, cijeli advent.
+""",
+        },
+        "en": {
+            "slug": "tis-the-season",
+            "naslov": "’Tis the Season",
+            "opis": "A sketch about Advent with children: the bora, the queue for Saint Nicholas and glitter until Easter.",
+            "tekst": """
+There are two kinds of people at Advent, in any town or village. Those who come for the mulled wine (or the increasingly popular gin) and those who come with children.
+
+I’m the second kind. Although I can hover at the edges of the first group, and sometimes briefly join them, provided I’m sure the child is on the carousel and that this lovely drink definitely isn’t going to go cold or be spilled. Romantic strolls along the very limits of my tolerance.
+
+Preparations for Advent begin in my head the day before: what time we’ll get up (even though we’re all awake by six anyway), who will eat what and when, so they’re full when we get there, and what I’ll dress them in so they don’t freeze.
+
+In the morning, when everyone is washed, dressed and fed, we start getting ready to leave. Warm thermal socks. Warm trainers, which will earn me two protests and perhaps one stuck-out tongue, because they’re no good for running. The thickest winter coats, in which they stand like penguins on ice, unable to manoeuvre without help. Water, fruit, maybe snacks, tissues (wet and dry), a change of clothes.
+
+The programme starts as announced. At the same moment, so does a strong bora. The bora is never announced in advance, not properly anyway, but it always shows up. It creeps in and settles into your bones. You smile and gaze longingly at a hot drink. Any hot drink at all.
+
+We’ve come to a programme with workshops. My children, of course, couldn’t care less about workshops. For now. They see the carriage and the little train, the Croatian fritters, the balloons, the candyfloss. A real *jackpot* for a quiet evening.
+
+Whichever queue I join, it’s the wrong one. The longest is, of course, the one for Saint Nicholas or Father Christmas. I lose patience at once, despite all my training in queues for ID cards and course registration at the student office. While we wait, the two of mine change their minds three times about what they want for Christmas. Raspberries, which you can only buy in summer. Swimming goggles, same thing. A pool that won’t fit in the garden. Glitter, a car of their own, and socks with princesses or Paw Patrol. Modest, I admit. When it’s our turn, they both go quiet. No, I’m sorry, neither of them says what they wish. One freezes, the other screams, but not a single wish is uttered. My husband takes pictures while I hold one under my arm like a loaf of bread and grab the other by the hood so she doesn’t wander off to the carriage on her own. Lovely. We’ve done the Christmas photo too. *One take.*
+
+Next up is the Christmas decoration workshop. With glitter, of course. And scissors, and glue, and string. I take a deep breath. The glitter will be in my hair and theirs, in the car, in the washing machine, and from there it will move on to other clothes in the wash, all the way to Easter. My daughter will be delighted. My husband, not so much.
+
+Time for the show comes quickly. Read: Croatian fritters for everyone. Which also means we’ll all get to sit down. The kids in the front row, the two of us at a high table. At last. They clap, they laugh, I take pictures and think: "Ah, ’tis the season to be jolly!" And just as the elf reveals the present under the tree and waits for the children to shout "There it is!" all together, I hear: "Mummy, I need a poo!" Some sort of present has definitely arrived.
+
+We hurry to find a place, and the hardest part of all is peeling off the layers while keeping hold of the child. Mind you don’t dip the scarf, don’t drop the glove. Dropped it. Then dig for the wet wipes with your other hand, which are, naturally, at the bottom of the bag. Who put them there?! I wipe, I hold, I grab, and after three and a half minutes that feel like three hours, we’re back outside.
+
+The fritters are still hot when we get back. My little boy blows on them with such dedication that the icing sugar ends up in my eyes. Two fall on the floor. I spend the rest of the show explaining why we don’t eat food off the floor, no matter how delicious it is.
+
+We head home by carriage. The queue had fallen apart by the end of the programme, and it isn’t far anyway. The mulled wine stays at the high tables, far from the stage and the craft workshops. It still smells wonderful, but I have to remember where the other glove is.
+
+And then I realise I didn’t see the lights and decorations in the square. I’ve been watching the children watching the lights and decorations. And that, I suppose, is what Advent is all about.
+""",
+        },
+        "it": {
+            "slug": "e-quel-periodo-dellanno",
+            "naslov": "È quel periodo dell’anno",
+            "opis": "Un bozzetto sull’Avvento con i bambini: la bora, la fila per San Nicolò e brillantini fino a Pasqua.",
+            "tekst": """
+All'Avvento, in qualsiasi città o paese, ci sono due tipi di persone. Quelli che vengono per il vin brulé (o per il gin, sempre più di moda) e quelli che vengono con i bambini.
+
+Io sono del secondo gruppo. Anche se ogni tanto mi aggiro ai margini del primo e mi unisco a loro per qualche istante, purché sia sicura che il bambino sia sulla giostra e che quella meravigliosa bevanda non si raffreddi né finisca rovesciata. Passeggiate romantiche sul filo della mia pazienza.
+
+I preparativi per l'Avvento cominciano nella mia testa il giorno prima: a che ora ci alzeremo (anche se alle sei siamo comunque tutti svegli), chi mangerà cosa e quando, perché arrivino a destinazione a pancia piena, e cosa fargli indossare perché non prendano freddo.
+
+La mattina, quando tutti sono lavati, vestiti e sfamati, comincia la preparazione per uscire. Calzini termici. Scarpe da ginnastica calde, che mi valgono due proteste e forse una linguaccia, perché non sono adatte a correre. I giubbotti più pesanti, con cui stanno come pinguini sul ghiaccio e senza aiuto fanno fatica a muoversi. Acqua, frutta, magari qualche snack, fazzoletti (umidificati e normali), un cambio di vestiti.
+
+Il programma comincia come annunciato. Nello stesso momento comincia anche una bora forte. La bora non viene mai annunciata in anticipo, almeno non come si deve, ma arriva sempre. Si insinua e ti entra nelle ossa. Tu sorridi e guardi con nostalgia una bevanda calda. Una qualsiasi.
+
+Siamo venuti a un programma con i laboratori. Ai miei figli i laboratori, naturalmente, non interessano. Per adesso. Loro vedono la carrozza e il trenino, le frittelle, i palloncini, lo zucchero filato. Un vero *jackpot* per una serata tranquilla.
+
+Qualsiasi fila io scelga, è quella sbagliata. La più lunga resta comunque quella per San Nicolò o Babbo Natale. Perdo subito la pazienza, anche se mi sono allenata nelle file per la carta d'identità e per l'iscrizione agli esami in segreteria. Mentre aspettiamo, i miei cambiano idea tre volte su cosa vogliono per Natale. Lamponi, che si trovano solo d'estate. Occhialini da nuoto, stessa cosa. Una piscina che non entra in giardino. Brillantini, una macchina tutta loro e calzini con le principesse o con i Paw Patrol. Modesti, lo ammetto. Quando tocca a noi, stanno zitti tutti e due. No, chiedo scusa, nessuno dice il suo desiderio. Uno si pietrifica, l'altra urla, ma del desiderio neanche l'ombra. Mio marito scatta foto mentre io tengo uno sottobraccio come una pagnotta e acchiappo l'altra per il cappuccio perché non vada da sola alla carrozza. Bellissimo. Abbiamo fatto anche la foto di Natale. *One take.*
+
+Il prossimo appuntamento è il laboratorio di decorazioni natalizie. Con i brillantini, naturalmente. E forbici, e colla, e filo. Faccio un respiro profondo. I brillantini finiranno nei miei capelli e nei loro, in macchina, in lavatrice, e da lì passeranno agli altri vestiti a ogni lavaggio, fino a Pasqua. La piccola sarà felicissima. Mio marito non tanto.
+
+Arriva presto l'ora dello spettacolo. Leggi: frittelle per tutti. Il che significa anche che ci sederemo tutti. I bambini in prima fila, noi due a un tavolino alto. Finalmente. Applaudono, ridono, io scatto foto e penso: «Ah, il periodo più bello dell'anno!» E proprio quando l'elfo scopre il regalo sotto l'albero e aspetta che i bambini gridino in coro «Eccolo!», sento: «Mamma, devo fare la cacca!» Un regalo, di sicuro, è arrivato.
+
+Cerchiamo in fretta un posto, e la cosa più difficile di tutte è togliere gli strati di vestiti senza lasciar andare il bambino. Attenta a non bagnare la sciarpa, a non far cadere il guanto. È caduto. Poi con l'altra mano cerca le salviette umidificate, che sono, naturalmente, in fondo alla borsa. Chi le ha messe lì?! Pulisco, tengo, afferro, e dopo tre minuti e mezzo che sembrano tre ore, eccoci fuori.
+
+Le frittelle sono ancora calde quando torniamo. Il piccolo ci soffia sopra con tale dedizione che lo zucchero a velo mi finisce negli occhi. Due cadono per terra. Passo il resto dello spettacolo a spiegare perché non si mangia da terra, per quanto sia buono.
+
+Torniamo a casa in carrozza. Alla fine del programma la fila si era sciolta, e comunque non è lontano. Il vin brulé resta ai tavolini alti, lontano dal palco e dai laboratori creativi. Profuma ancora, ma io devo ricordarmi dov'è l'altro guanto.
+
+E poi mi accorgo di non aver visto le luci e le decorazioni in piazza. Ho guardato i bambini guardare le luci e le decorazioni. E questo, credo, è tutto l'Avvento.
+""",
+        },
+    },
+    {
         "vrsta": "pjesma",
         "datum": "2026-12-02",
         "hr": {
