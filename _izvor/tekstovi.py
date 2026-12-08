@@ -74,7 +74,7 @@ And then I realise I didn’t see the lights and decorations in the square. I’
         "it": {
             "slug": "e-quel-periodo-dellanno",
             "naslov": "È quel periodo dell’anno",
-            "opis": "Un bozzetto sull’Avvento con i bambini: la bora, la fila per San Nicolò e brillantini fino a Pasqua.",
+            "opis": "Un bozzetto sull’Avvento con i bambini: la bora, la fila per San Niccolò e brillantini fino a Pasqua.",
             "tekst": """
 All'Avvento, in qualsiasi città o paese, ci sono due tipi di persone. Quelli che vengono per il vin brulé (o per il gin, sempre più di moda) e quelli che vengono con i bambini.
 
@@ -88,7 +88,7 @@ Il programma comincia come annunciato. Nello stesso momento comincia anche una b
 
 Siamo venuti a un programma con i laboratori. Ai miei figli i laboratori, naturalmente, non interessano. Per adesso. Loro vedono la carrozza e il trenino, le frittelle, i palloncini, lo zucchero filato. Un vero *jackpot* per una serata tranquilla.
 
-Qualsiasi fila io scelga, è quella sbagliata. La più lunga resta comunque quella per San Nicolò o Babbo Natale. Perdo subito la pazienza, anche se mi sono allenata nelle file per la carta d'identità e per l'iscrizione agli esami in segreteria. Mentre aspettiamo, i miei cambiano idea tre volte su cosa vogliono per Natale. Lamponi, che si trovano solo d'estate. Occhialini da nuoto, stessa cosa. Una piscina che non entra in giardino. Brillantini, una macchina tutta loro e calzini con le principesse o con i Paw Patrol. Modesti, lo ammetto. Quando tocca a noi, stanno zitti tutti e due. No, chiedo scusa, nessuno dice il suo desiderio. Uno si pietrifica, l'altra urla, ma del desiderio neanche l'ombra. Mio marito scatta foto mentre io tengo uno sottobraccio come una pagnotta e acchiappo l'altra per il cappuccio perché non vada da sola alla carrozza. Bellissimo. Abbiamo fatto anche la foto di Natale. *One take.*
+Qualsiasi fila io scelga, è quella sbagliata. La più lunga resta comunque quella per San Niccolò o Babbo Natale. Perdo subito la pazienza, anche se mi sono allenata nelle file per la carta d'identità e per l'iscrizione agli esami in segreteria. Mentre aspettiamo, i miei cambiano idea tre volte su cosa vogliono per Natale. Lamponi, che si trovano solo d'estate. Occhialini da nuoto, stessa cosa. Una piscina che non entra in giardino. Brillantini, una macchina tutta loro e calzini con le principesse o con i Paw Patrol. Modesti, lo ammetto. Quando tocca a noi, stanno zitti tutti e due. No, chiedo scusa, nessuno dice il suo desiderio. Uno si pietrifica, l'altra urla, ma del desiderio neanche l'ombra. Mio marito scatta foto mentre io tengo uno sottobraccio come una pagnotta e acchiappo l'altra per il cappuccio perché non vada da sola alla carrozza. Bellissimo. Abbiamo fatto anche la foto di Natale. *One take.*
 
 Il prossimo appuntamento è il laboratorio di decorazioni natalizie. Con i brillantini, naturalmente. E forbici, e colla, e filo. Faccio un respiro profondo. I brillantini finiranno nei miei capelli e nei loro, in macchina, in lavatrice, e da lì passeranno agli altri vestiti a ogni lavaggio, fino a Pasqua. La piccola sarà felicissima. Mio marito non tanto.
 
