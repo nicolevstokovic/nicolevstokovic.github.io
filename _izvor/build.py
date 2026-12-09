@@ -23,7 +23,6 @@ TEKSTOVI = sorted([t for t in SVI_TEKSTOVI if PREGLED or date.fromisoformat(t["d
 
 SITE = "https://nicolevstokovic.com"
 IME = "Nicole Vojak Štoković"
-EMAIL = "nicolevojak@gmail.com"
 MREZE = [
     ("Instagram", "https://www.instagram.com/nicolevstokovic/", "@nicolevstokovic"),
     ("Facebook", "https://www.facebook.com/nicolevstokovic", "nicolevstokovic"),
@@ -66,7 +65,7 @@ L = {
         ],
         "kontakt": "Kontakt",
         "kontakt_naslov": "Pišite mi",
-        "kontakt_tekst": "Za suradnju na tekstovima, prijedloge tema i priče koje bi trebalo ispričati.",
+        "kontakt_tekst": "Za suradnju na tekstovima, prijedloge tema i priče koje bi trebalo ispričati, pošaljite mi poruku na LinkedInu ili Instagramu.",
         "kopiraj": "Kopiraj", "kopirano": "Kopirano",
         "natrag": "Svi tekstovi",
         "jos": "Još iz bilježnice",
@@ -105,7 +104,7 @@ L = {
         ],
         "kontakt": "Contact",
         "kontakt_naslov": "Write to me",
-        "kontakt_tekst": "For writing collaborations, topic suggestions and stories that deserve to be told.",
+        "kontakt_tekst": "For writing collaborations, topic suggestions and stories that deserve to be told, send me a message on LinkedIn or Instagram.",
         "kopiraj": "Copy", "kopirano": "Copied",
         "natrag": "All writing",
         "jos": "More from the notebook",
@@ -144,7 +143,7 @@ L = {
         ],
         "kontakt": "Contatti",
         "kontakt_naslov": "Scrivetemi",
-        "kontakt_tekst": "Per collaborazioni sui testi, proposte di temi e storie che meritano di essere raccontate.",
+        "kontakt_tekst": "Per collaborazioni sui testi, proposte di temi e storie che meritano di essere raccontate, scrivetemi un messaggio su LinkedIn o Instagram.",
         "kopiraj": "Copia", "kopirano": "Copiato",
         "natrag": "Tutti i testi",
         "jos": "Altro dal taccuino",
@@ -290,7 +289,6 @@ class Gradnja:
             "jobTitle": L[lang]["job"],
             "url": SITE + POCETNA[lang],
             "image": SITE + "/" + FOTO,
-            "email": "mailto:" + EMAIL,
             "address": {"@type": "PostalAddress", "addressRegion": "Istarska županija", "addressCountry": "HR"},
             "knowsLanguage": ["hr", "it", "en"],
             "knowsAbout": ["zdravlje", "majčinstvo", "roditeljstvo", "mentalno zdravlje", "lokalne priče", "radio"],
@@ -405,7 +403,7 @@ try{{navigator.clipboard.writeText(el.textContent).then(function(){{c.textConten
       <div class="label">{E(S['kontakt'])}</div>
       <h2 id="c-naslov">{E(S['kontakt_naslov'])}</h2>
       <p>{E(S['kontakt_tekst'])}</p>
-      <div class="mail"><span id="email">{EMAIL}</span><button type="button" id="copy">{E(S['kopiraj'])}</button></div>
+      <p class="kontakt-gumbi"><a class="btn" href="https://www.linkedin.com/in/nicolevstokovic" target="_blank" rel="me noopener">LinkedIn</a> <a class="btn" href="https://www.instagram.com/nicolevstokovic/" target="_blank" rel="me noopener">Instagram</a></p>
       <ul class="social">{mreze}</ul>
     </div></div>
   </section>
