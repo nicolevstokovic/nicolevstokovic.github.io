@@ -333,18 +333,19 @@ try{{navigator.clipboard.writeText(el.textContent).then(function(){{c.textConten
         path = POCETNA[lang]
         S = L[lang]
         alternates = dict(POCETNA)
-        kol = next(t for t in TEKSTOVI if t["vrsta"] == "kolumna")
+        TL = [t for t in TEKSTOVI if lang in t]  # tekst može postojati samo na nekim jezicima
+        kol = next(t for t in TL if t["vrsta"] == "kolumna")
         isj = "".join(f"<p>{F(' '.join(b.split()))}</p>" for b in self.isjecak(kol, lang, 2))
         tabs = f'<button type="button" id="f-sve" data-f="sve" aria-pressed="true">{E(S["sve"])}</button>' + "".join(
             f'<button type="button" id="f-{v}" data-f="{v}" aria-pressed="false">{E(S["vrste"][v][1])}</button>'
-            for v in ["kolumna", "pjesma", "crtica"] if any(t["vrsta"] == v for t in TEKSTOVI)
+            for v in ["kolumna", "pjesma", "crtica"] if any(t["vrsta"] == v for t in TL)
         )
         items = "".join(
             f"""<li data-kind="{t['vrsta']}"><a href="{self.rel(path, tekst_url(t, lang))}">
 <span class="kind">{E(S['vrste'][t['vrsta']][0])} · {datum_txt(t['datum'], lang)}</span>
 <span class="ttl">{E(t[lang]['naslov'])}</span>
 <span class="excerpt">{E(t[lang]['opis'])}</span></a></li>"""
-            for t in TEKSTOVI
+            for t in TL
         )
         bio = "".join(f"<p>{E(p)}</p>" for p in S["bio"])
         mreze = "".join(
@@ -427,8 +428,8 @@ try{{navigator.clipboard.writeText(el.textContent).then(function(){{c.textConten
     def tekst(self, t, lang):
         S = L[lang]
         path = tekst_url(t, lang)
-        alternates = {lg: tekst_url(t, lg) for lg in JEZICI}
-        ostali = [o for o in TEKSTOVI if o is not t][:3]
+        alternates = {lg: (tekst_url(t, lg) if lg in t else POCETNA[lg]) for lg in JEZICI}
+        ostali = [o for o in TEKSTOVI if o is not t and lang in o][:3]
         jos = "".join(
             f"""<li><a href="{self.rel(path, tekst_url(o, lang))}"><span class="kind">{E(S['vrste'][o['vrsta']][0])}</span>
 <span class="ttl">{E(o[lang]['naslov'])}</span></a></li>""" for o in ostali
@@ -526,7 +527,8 @@ try{{navigator.clipboard.writeText(el.textContent).then(function(){{c.textConten
         for lang in JEZICI:
             self.pocetna(lang)
             for t in TEKSTOVI:
-                self.tekst(t, lang)
+                if lang in t:
+                    self.tekst(t, lang)
         if not self.pregled:
             self.stranica_404()
         self.sitemap()

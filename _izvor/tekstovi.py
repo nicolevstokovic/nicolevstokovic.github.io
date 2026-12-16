@@ -6,6 +6,50 @@
 TEKSTOVI = [
     {
         "vrsta": "crtica",
+        "datum": "2026-12-16",
+        "hr": {
+            "slug": "rudolf-i-snjegovic",
+            "naslov": "Rudolf i snjegović",
+            "opis": "Crtica o božićnoj radionici u vrtiću, kuglicama stiropora i ukrasu koji se objesi oko vrata.",
+            "tekst": """
+Imam talent ili dva. Hobije na kojima sam radila, interese koje sam batalila. Ali ono što stvarno nemam je ljubav i vještina za izradu nečeg rukama. Rukotvorine.
+
+Divim se ljudima koji slikaju na svili ili od jedne šišarke naprave sovu. Ja ne mogu. Probala sam. Više puta. Jedino što mi uspije je zalijepiti prste, isprljati odjeću i izrezbariti stol.
+
+Ali kad dobiješ djecu, moraš ponovno probati. Zbog njih, ne zbog sebe.
+
+Tako dođe prosinac i božićna radionica u vrtiću. Šljokice s adventa još su u perilici.
+
+Stol je prekriven novinama. Djeca dobiju škare, ljepilo i konac. Ja dobijem zadatak: snježnu kuglu s Rudolfom unutra i snjegovića od stare bijele čarape. Moja kći i ja podijelile smo posao. Ja crtam, ona reže. Zajedno lijepimo.
+
+Rudolf je prošao donekle dobro. Nos mu je, doduše, ispao veći od očiju. Onda je trebalo ubaciti sitne kuglice stiropora. Kihnula sam. Kuglice su završile u mom krilu, u čarapi, u rukavu. Samo ne tamo gdje treba. Ostatak mi je ona puhnula u kosu.
+
+„Radimo skupa, a ne jedno protiv drugog“, opomenula ju je teta.
+
+Dok je ona držala kuglu, ja sam lijepila. Zalijepila sam si srednji prst i prstenjak. Značajno. Na malom prstu već se nazirao plik.
+
+„Još mašna!“
+
+Uzdahnula sam. Teta mi je stavila ruku na rame: „Malo ste umorni, pa vam ne ide…“ Nisam imala srca reći joj da je riječ o nedostatku sposobnosti.
+
+Snjegović je bio posebna priča. Čarapu smo lako napunili. Problem su bili modni dodaci, za čiju se boju moja kći nikako nije mogla odlučiti. Pa botuni. Spekla sam se ljepilom i ovdje. Oči su mu ispale nakrivo, a nos, opet, upitne veličine.
+
+Rudolf se jedva držao u kugli. Špaga se rasparala. Snjegović je izgledao kao pravi modni mačak, samo što mu je zadnje detalje ukrala dizajnerica.
+
+„Mama, vidi me!“ viknula je, sa šljokicama po obrazima.
+
+Nasmijala sam se. Što drugo.
+
+Oba ukrasa objesile smo na bor u vrtiću. „Najljepši su“, kažem napola cinično i već ih slikam za muža, koji će me za večerom zadirkivati.
+
+„Ti si najljepša“, kaže moja mala i objesi mi se oko vrata.
+
+I to je možda najljepši ukras koji imam.
+""",
+        },
+    },
+    {
+        "vrsta": "crtica",
         "datum": "2026-12-09",
         "hr": {
             "slug": "to-je-doba-godine",
