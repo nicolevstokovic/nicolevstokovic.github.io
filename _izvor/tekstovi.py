@@ -5,6 +5,50 @@
 
 TEKSTOVI = [
     {
+        "vrsta": "kolumna",
+        "datum": "2026-12-23",
+        "hr": {
+            "slug": "ne-moram",
+            "naslov": "Ne moram",
+            "opis": "Kad u prosincu trebaš biti svugdje istovremeno: o blagdanskom pritisku na majke, uz razgovor s psihologinjom Luanom Poleis.",
+            "tekst": """
+Ovog prosinca, osim crvenih datuma u kalendaru, imala sam brdo škrabotina, samoljepljivih papirića i oznaka markerom u boji. Zapisa u mobitelu, u rokovniku i bar nekoliko u glavi. Jedan se, vrlo vjerojatno, sam izbrisao.
+
+Predstava u šest, radionica sutra u pet, poziv 1, poziv 2, poslati paket, složiti robu, predati izvješće. Između toga trgovina, jer nećaci još nemaju poklon. Kuća bi trebala biti sređena prije nego što dođu gosti. Bor bi već trebao biti postavljen. (A gdje je? I gdje smo prošle godine spremili ukrase?) Ručak bi trebao biti složen prije nego što kuća bude sređena. A ja bih trebala biti na sva tri mjesta istovremeno. Ispeglana (ili samo uredna). Po mogućnosti oprane kose, iako mi se tako nije potrefio dan.
+
+Ove godine shvatila sam da me ne umara posao. Umara me „trebala bih“.
+
+Znam i odakle dolazi. Od one žene koja „sve stigne“. Ona ima uređen dom, opranu i složenu robu, poklone zamotane do petnaestog, ručak spreman za danas, a u zamrzivaču dva za svaki slučaj. I, naravno, vremena za sebe. Nikad je nisam upoznala. Mislim da ne postoji. Ali svakog prosinca nekako mi stoji iza leđa i gleda.
+
+. . .
+
+Za ovu kolumnu razgovarala sam s psihologinjom Luanom Poleis iz Višnjana. Htjela sam znati je li ta žena moja izmišljotina ili je dobivamo zajedno s prvim adventskim vijencem.
+
+Odgovor je: pomalo oboje. Društvena ideja o tome kakva bi majka trebala biti i naša vlastita uvjerenja toliko su se isprepleli da ih više ne razlikujemo. A kad vlastitu vrijednost mjerimo onim što smo napravile, umjesto onim tko jesmo, svaki neobavljeni zadatak počne izgledati kao dokaz da nismo dovoljno dobre.
+
+Zato je „ne moram“ tako teška rečenica. Jednostavna za izgovoriti, a toliko teška za prihvatiti.
+
+Kad je ipak izgovorimo, kaže Luana, prvo dođe „mrvica straha kako će drugi reagirati“. Potpuno normalna. A nakon nje „neko zadovoljstvo jer smo čuli sebe i zadovoljili sebe“.
+
+Isprobala sam. Prvi put kad sam rekla „ovaj put ne mogu“, čekala sam da se nešto sruši. Kratak grč u želucu ipak je bio bezbolan. Lavina objašnjenja zašto bih ipak morala nije me stigla. Ništa se nije srušilo. Netko je rekao: „Ma naravno, vidimo se drugi put.“ I to je bilo sve.
+
+Možda mi nije bilo toliko teško odbiti obvezu koliko prihvatiti da će netko drugi nešto morati napraviti umjesto mene. Ili da se nešto jednostavno neće napraviti.
+
+. . .
+
+Pitala sam je i čega će se djeca sjećati: mame koja je bila svugdje ili mame koja je bila tu. Rekla je da će se najčešće sjećati nečeg trećeg. Nečeg što nismo ni planirale. Podsjetila me da ponekad kroz vlastita očekivanja i želje pokušavamo stvoriti djetinjstvo kakvo smo same zamišljale (Za njih ili za sebe?). No djeca imaju vlastitu perspektivu, vlastite potrebe i vlastita sjećanja. Zato mi je savjetovala da ih jednostavno pitamo što im je važno.
+
+Pitala sam. Sin želi slagati kocke s tatom i sekom. Kći želi da plešemo po dnevnom. Nitko nije spomenuo sređenu kuću, složenu robu, savršene ukrase, ručak savršeno aranžiran. (Dobro, francusku možda ipak da.)
+
+Zato sada pišem drugačiji popis. Popis onoga što ne moram. Ne moram na svaki poklon staviti mašnu. Ne moram obići svaku predstavu. Ne moram imati pet kolača za ručak.
+
+Kuća neće biti savršeno sređena. Neki pokloni stići će u siječnju. Ručak će biti onaj koji se uglavnom sam napravi u pećnici.
+
+A ja ću, za promjenu, biti na jednom mjestu.
+""",
+        },
+    },
+    {
         "vrsta": "crtica",
         "datum": "2026-12-16",
         "hr": {
